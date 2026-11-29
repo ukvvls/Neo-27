@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Realme UI 27 — a complete interactive web concept for RMX3195">
+  <title>realme UI 27</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wallpaper"></div>
+  <main class="device" id="device">
+    <div class="statusbar" id="statusbar">
+      <span id="statusTime">09:41</span>
+      <div class="status-right"><span>5G</span><span>▮▮▮</span><span>◖</span><span id="battery">87%</span></div>
+    </div>
+
+    <section class="lock-screen screen active" id="lockScreen">
+      <div class="lock-top"><span>Monday, November 30</span><span class="weather-mini">☀ 24°</span></div>
+      <div class="lock-clock" id="lockClock">09:41</div>
+      <div class="lock-date" id="lockDate">Monday, November 30</div>
+      <div class="lock-notice glass">
+        <div class="notice-icon">◈</div><div><b>Welcome to realme UI 27</b><small>Your device experience, reimagined.</small></div>
+      </div>
+      <div class="lock-bottom"><span>◉</span><span class="unlock-hint">Swipe up to unlock</span><span>◍</span></div>
+      <button class="unlock-hit" id="unlockBtn" aria-label="Unlock"></button>
+    </section>
+
+    <section class="home-screen screen" id="homeScreen">
+      <div class="home-head"><div><div class="greeting" id="greeting">Good morning</div><div class="home-date" id="homeDate">Monday, November 30</div></div><button class="avatar" data-open="settings">A</button></div>
+      <div class="search-pill glass" id="searchOpen"><span>⌕</span><span>Search apps, settings and more</span><span class="mic">◖</span></div>
+      <div class="widget-grid">
+        <div class="weather-widget glass"><div class="widget-label">Tanta · Today</div><div class="weather-main"><span>☀</span><b>24°</b></div><div class="widget-sub">Sunny · H:27° L:18°</div></div>
+        <div class="clock-widget glass"><div class="widget-label">LOCAL TIME</div><div class="widget-clock" id="widgetClock">09:41</div><div class="widget-sub">Cairo, Egypt</div></div>
+      </div>
+      <div class="section-row"><span>Suggested</span><span class="muted">Your space</span></div>
+      <div class="app-grid" id="homeApps">
+        <button class="app" data-open="phone"><i class="app-icon phone">☎</i><span>Phone</span></button>
+        <button class="app" data-open="messages"><i class="app-icon messages">✉</i><span>Messages</span></button>
+        <button class="app" data-open="camera"><i class="app-icon camera">◉</i><span>Camera</span></button>
+        <button class="app" data-open="gallery"><i class="app-icon gallery">▧</i><span>Gallery</span></button>
+        <button class="app" data-open="browser"><i class="app-icon browser">◎</i><span>Browser</span></button>
+        <button class="app" data-open="settings"><i class="app-icon settings">⚙</i><span>Settings</span></button>
+        <button class="app" data-open="ai"><i class="app-icon ai">✧</i><span>AI Studio</span></button>
+        <button class="app" data-open="tools"><i class="app-icon tools">▦</i><span>Tools</span></button>
+      </div>
+      <div class="dock glass">
+        <button class="dock-app" data-open="phone">☎</button><button class="dock-app" data-open="messages">✉</button><button class="dock-app" data-open="browser">◎</button><button class="dock-app" data-open="apps">⠿</button>
+      </div>
+      <div class="gesture-bar"></div>
+    </section>
+
+    <section class="app-screen screen" id="appScreen">
+      <header class="app-header"><button class="back-btn" id="backBtn">‹</button><div><div class="app-title" id="appTitle">Settings</div><div class="app-subtitle" id="appSubtitle">Personalize your device</div></div><button class="header-more" id="headerMore">•••</button></header>
+      <div class="app-content" id="appContent"></div>
+      <div class="gesture-bar dark"></div>
+    </section>
+
+    <section class="shade" id="shade">
+      <div class="shade-handle"></div>
+      <div class="shade-head"><div><div class="shade-time" id="shadeTime">09:41</div><div class="shade-date" id="shadeDate">Mon, Nov 30</div></div><button class="shade-settings" data-open="settings">⚙</button></div>
+      <div class="brightness glass"><span>☼</span><div class="brightness-track"><i></i></div><span>◐</span></div>
+      <div class="quick-grid">
+        <button class="quick-tile on"><span>⌁</span><b>Internet</b><small>Connected</small></button>
+        <button class="quick-tile on"><span>◉</span><b>Bluetooth</b><small>On</small></button>
+        <button class="quick-tile"><span>◈</span><b>Do Not Disturb</b><small>Off</small></button>
+        <button class="quick-tile"><span>✈</span><b>Airplane mode</b><small>Off</small></button>
+        <button class="quick-tile"><span>▣</span><b>Dark mode</b><small>On</small></button>
+        <button class="quick-tile"><span>⌖</span><b>Location</b><small>On</small></button>
+      </div>
+      <div class="shade-section"><b>Notifications</b><button id="clearNotifications">Clear all</button></div>
+      <div class="notification glass"><span class="notice-icon">◈</span><div><b>System UI</b><small>Explore your new realme UI experience.</small><small class="notif-time">now</small></div></div>
+      <div class="notification glass"><span class="notice-icon">✧</span><div><b>AI Studio</b><small>Your creative assistant is ready to help.</small><small class="notif-time">2 min ago</small></div></div>
+      <div class="shade-footer">Swipe up to close</div>
+    </section>
+
+    <div class="toast" id="toast"></div>
+    <div class="nav-gesture" id="navGesture"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
